@@ -1,0 +1,9 @@
+- [Space Game](README.md)
+- **Архитектура**
+  - [Обзор](docs/architecture/overview.md)
+  - [Сущности и компоненты](docs/architecture/entity-system.md)
+- **Геймплей**
+  - [Управление](docs/gameplay/controls.md)
+- **Мобильная версия**
+  - [План портирования](docs/mobile/porting-plan.md)
+  - [Сетевой слой](docs/mobile/network-layer.md)
