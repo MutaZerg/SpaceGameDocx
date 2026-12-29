@@ -1,3 +1,3 @@
 - [Главная](README.md)
 - [Архитектура](Dox/architech/all_simple_short.md)
-- [Игра](Dox/game/cintrols.md)
+- [Игра](Dox/game/controls.md)
