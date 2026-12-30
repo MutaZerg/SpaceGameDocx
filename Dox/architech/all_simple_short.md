@@ -21,3 +21,5 @@
 | Управление | Клавиатура/мышь | Тач-жесты |
 | Рендеринг | OpenGL | OpenGL ES 3.0 |
 | Многопоточность | `Task` | `Coroutine` |
+
+[К Entity](/Dox/architech/entity.md)

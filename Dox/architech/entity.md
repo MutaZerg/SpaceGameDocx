@@ -23,3 +23,6 @@ abstract class Entity {
 | Transform | Позиция, поворот | Да |
 | Collider | Обнаружение столкновений | Для физических |
 | Renderer | Визуализация | Для видимых |
+
+
+[К Controls](/Dox/game/controls.md)
